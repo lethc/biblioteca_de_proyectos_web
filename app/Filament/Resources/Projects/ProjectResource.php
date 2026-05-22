@@ -23,6 +23,7 @@ class ProjectResource extends Resource
 
     protected static ?string $modelLabel = 'Proyecto';
     protected static ?string $pluralModelLabel = 'Proyectos';
+    protected static ?string $navigationLabel = 'Proyectos';
 
     protected static string|\UnitEnum|null $navigationGroup =
     'Gestión de proyectos';

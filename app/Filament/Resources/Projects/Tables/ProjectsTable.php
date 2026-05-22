@@ -14,14 +14,16 @@ class ProjectsTable
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('title')
+                    ->label('Título')
                     ->searchable()
                     ->sortable(),
 
                 Tables\Columns\TextColumn::make('group.name')
-                    ->label('Group')
+                    ->label('Grupo')
                     ->sortable(),
 
                 Tables\Columns\TextColumn::make('status')
+                    ->label('Estado')
                     ->badge()
                     ->color(fn (string $state): string => match ($state) {
                         'pending' => 'gray',
@@ -32,14 +34,16 @@ class ProjectsTable
 
                 /* timestamps visibles */
                 Tables\Columns\TextColumn::make('updated_at')
+                    ->label('Actualizado')
                     ->since(),
 
                 Tables\Columns\TextColumn::make('created_at')
+                    ->label('Creado en')
                     ->dateTime()
                     ->sortable(),
 
                 Tables\Columns\TextColumn::make('user.name')
-                    ->label('Owner')
+                    ->label('Propietario')
                     ->searchable()
                     ->sortable(),
             ]);
