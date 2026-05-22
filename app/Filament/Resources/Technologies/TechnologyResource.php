@@ -22,6 +22,7 @@ class TechnologyResource extends Resource
 
     protected static ?string $modelLabel = 'Tecnología';
     protected static ?string $pluralModelLabel = 'Tecnologías';
+    protected static ?string $navigationLabel = 'Tecnologías';
 
     protected static string|\UnitEnum|null $navigationGroup =
         'Desarrollo';

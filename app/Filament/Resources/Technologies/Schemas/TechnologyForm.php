@@ -13,10 +13,12 @@ class TechnologyForm
         return $schema
             ->components([
                 Forms\Components\TextInput::make('name')
+                    ->label('Nombre')
                     ->required()
                     ->maxLength(255),
 
                 Forms\Components\TextInput::make('category')
+                    ->label('Categoría')
                     ->maxLength(255),
             ]);
     }
