@@ -13,10 +13,12 @@ class GroupForm
         return $schema
             ->components([
                 Forms\Components\TextInput::make('name')
+                    ->label('Nombre')
                     ->required()
                     ->maxLength(255),
 
                 Forms\Components\Textarea::make('description')
+                    ->label('Descripción')
                     ->rows(4),
             ]);
     }

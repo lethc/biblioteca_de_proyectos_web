@@ -22,6 +22,7 @@ class GroupResource extends Resource
 
     protected static ?string $modelLabel = 'Grupo';
     protected static ?string $pluralModelLabel = 'Grupos';
+    protected static ?string $navigationLabel = 'Grupos';
 
     protected static string|\UnitEnum|null $navigationGroup =
         'Organización';
