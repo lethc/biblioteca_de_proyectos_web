@@ -18,15 +18,17 @@ class TasksTable
             ->columns([
 
                 Tables\Columns\TextColumn::make('title')
+                    ->label('Título')
                     ->searchable()
                     ->sortable(),
 
                 Tables\Columns\TextColumn::make('project.title')
-                    ->label('Project')
+                    ->label('Proyecto')
                     ->searchable()
                     ->sortable(),
 
                 Tables\Columns\TextColumn::make('status')
+                    ->label('Estado')
                     ->badge()
                     ->color(fn (string $state): string => match ($state) {
                         'pending' => 'gray',
@@ -35,29 +37,34 @@ class TasksTable
                     }),
 
                 Tables\Columns\TextColumn::make('progress')
+                    ->label('Progreso')
                     ->suffix('%')
                     ->sortable(),
 
                 Tables\Columns\TextColumn::make('start_date')
+                    ->label('Fecha de inicio')
                     ->date(),
 
                 Tables\Columns\TextColumn::make('due_date')
+                    ->label('Fecha de entrega')
                     ->date(),
 
                 Tables\Columns\TextColumn::make('updated_at')
-                    ->since()
-                    ->label('Updated'),
+                    ->label('Actualizado')
+                    ->since(),
 
             ])
             ->filters([
                 //
             ])
             ->recordActions([
-                EditAction::make(),
+                EditAction::make()
+                    ->label('Editar'),
             ])
             ->toolbarActions([
                 BulkActionGroup::make([
-                    DeleteBulkAction::make(),
+                    DeleteBulkAction::make()
+                        ->label('Eliminar seleccionados'),
                 ]),
             ]);
     }

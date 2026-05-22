@@ -22,6 +22,7 @@ class TaskResource extends Resource
 
     protected static ?string $modelLabel = 'Tarea';
     protected static ?string $pluralModelLabel = 'Tareas';
+    protected static ?string $navigationLabel = 'Tareas';
 
     protected static string|\UnitEnum|null $navigationGroup =
         'Gestión de proyectos';
